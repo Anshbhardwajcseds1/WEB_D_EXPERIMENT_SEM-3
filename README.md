@@ -4,6 +4,6 @@
 
 The Node.js, Express, and MongoDB exercises are organized in separate folders. See [the setup and route guide](./README-Exp5-9.md).
 
-## Experiment 10: MedLive 24/7
+## Experiment 10: MedLive screenshots
 
-A pharmacy finder with owner and administrator dashboards. See [Exp10 setup instructions](./Exp10/README.md). The real `.env` file and installed dependencies are intentionally excluded.
+Experiment 10 contains screenshots only. Sensitive configuration and personal data are redacted in the relevant images.
