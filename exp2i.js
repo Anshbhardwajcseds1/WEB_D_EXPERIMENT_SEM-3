@@ -1,6 +1,6 @@
 const fs=require('fs');
 //file create
-fs.writeFile('example.txt','Hello World i am ankit singer ',(err)=>{
+fs.writeFile('example.txt','Hello World i am ansh singer ',(err)=>{
     if(err) throw err;
     console.log('File created');
 });
