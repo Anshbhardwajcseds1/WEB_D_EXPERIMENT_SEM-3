@@ -1,0 +1,16 @@
+{
+  "name": "web-d-experiments-5-to-9",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FSD experiments 5 to 9: Node.js, Express, and MongoDB",
+  "scripts": {
+    "exp5": "node Exp5/Exp5(a).js",
+    "exp6": "node Exp6/Exp6.js",
+    "exp8": "node Exp8/Exp8.js",
+    "exp9": "node Exp9/Exp9.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^9.14.2"
+  }
+}
